@@ -1,0 +1,22 @@
+2025-11-08 17:58:18,805 - IP: 127.0.0.1 - ENDPOINT: / - METHOD: GET - DATA: 
+2025-11-08 17:59:27,286 - IP: 127.0.0.1 - ENDPOINT: / - METHOD: GET - DATA: 
+2025-11-08 17:59:47,650 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: GET - DATA: 
+2025-11-08 18:00:58,681 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'bad'}
+2025-11-08 18:21:07,179 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'bad'}
+2025-11-08 18:22:44,937 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'q': '<script>alert(1)</script>'}
+2025-11-08 18:23:04,015 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 18:23:05,141 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 18:23:06,303 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 18:23:07,485 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 18:23:08,586 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 18:23:09,775 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 19:40:24,055 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': "admin' OR 1=1 --", 'password': 'x'}
+2025-11-08 19:40:39,646 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': '<script>alert(1)</script>', 'password': 'x'}
+2025-11-08 19:41:07,253 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 19:41:08,395 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 19:41:09,528 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 19:41:10,869 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 19:41:12,008 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 19:41:13,174 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': 'admin', 'password': 'wrong'}
+2025-11-08 21:08:47,666 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': "admin' OR 1=1 --", 'password': 'x'}
+2025-11-08 21:10:16,051 - IP: 127.0.0.1 - ENDPOINT: /login - METHOD: POST - DATA: {'username': "admin' OR 1=1 --", 'password': 'x'}

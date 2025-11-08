@@ -1,0 +1,180 @@
+[
+  {
+    "timestamp": "2025-11-08T14:10:24.057530Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "SQL_INJECTION",
+      "SUSPICIOUS_USER_AGENT"
+    ],
+    "sample_data": "{\"username\": \"admin' OR 1=1 --\", \"password\": \"x\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "sqlmap/1.0",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "46",
+      "Expect": "100-continue",
+      "Connection": "Keep-Alive"
+    }
+  },
+  {
+    "timestamp": "2025-11-08T14:10:39.651578Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "SQL_INJECTION",
+      "XSS"
+    ],
+    "sample_data": "{\"username\": \"<script>alert(1)</script>\", \"password\": \"x\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.5909",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "55",
+      "Expect": "100-continue"
+    }
+  },
+  {
+    "timestamp": "2025-11-08T14:11:07.253599Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "SQL_INJECTION"
+    ],
+    "sample_data": "{\"username\": \"admin\", \"password\": \"wrong\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.5909",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "39",
+      "Expect": "100-continue"
+    }
+  },
+  {
+    "timestamp": "2025-11-08T14:11:08.395612Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "SQL_INJECTION"
+    ],
+    "sample_data": "{\"username\": \"admin\", \"password\": \"wrong\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.5909",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "39",
+      "Expect": "100-continue"
+    }
+  },
+  {
+    "timestamp": "2025-11-08T14:11:09.528751Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "BRUTE_FORCE",
+      "SQL_INJECTION"
+    ],
+    "sample_data": "{\"username\": \"admin\", \"password\": \"wrong\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.5909",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "39",
+      "Expect": "100-continue"
+    }
+  },
+  {
+    "timestamp": "2025-11-08T14:11:10.870793Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "BRUTE_FORCE",
+      "SQL_INJECTION"
+    ],
+    "sample_data": "{\"username\": \"admin\", \"password\": \"wrong\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.5909",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "39",
+      "Expect": "100-continue"
+    }
+  },
+  {
+    "timestamp": "2025-11-08T14:11:12.009139Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "BRUTE_FORCE",
+      "SQL_INJECTION"
+    ],
+    "sample_data": "{\"username\": \"admin\", \"password\": \"wrong\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.5909",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "39",
+      "Expect": "100-continue"
+    }
+  },
+  {
+    "timestamp": "2025-11-08T14:11:13.174654Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "BRUTE_FORCE",
+      "SQL_INJECTION"
+    ],
+    "sample_data": "{\"username\": \"admin\", \"password\": \"wrong\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.5909",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "39",
+      "Expect": "100-continue"
+    }
+  },
+  {
+    "timestamp": "2025-11-08T15:38:47.668220Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "SQL_INJECTION",
+      "SUSPICIOUS_USER_AGENT"
+    ],
+    "sample_data": "{\"username\": \"admin' OR 1=1 --\", \"password\": \"x\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "sqlmap/1.0",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "46",
+      "Connection": "Keep-Alive"
+    }
+  },
+  {
+    "timestamp": "2025-11-08T15:40:16.051500Z",
+    "src_ip": "127.0.0.1",
+    "endpoint": "/login",
+    "method": "POST",
+    "matched_rules": [
+      "SQL_INJECTION",
+      "SUSPICIOUS_USER_AGENT"
+    ],
+    "sample_data": "{\"username\": \"admin' OR 1=1 --\", \"password\": \"x\"}",
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "sqlmap/1.0",
+      "Host": "127.0.0.1:5000",
+      "Content-Length": "46"
+    }
+  }
+]
