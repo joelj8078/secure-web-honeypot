@@ -1,0 +1,6 @@
+2025-11-09T13:36:05.420965Z - Blocked IP 192.168.194.161 (reason: SQL_INJECTION) - added to D:\JOEL PERSONAL\7th sem\Application security II- Monitoring and Mitigation\secure-web-honeypot\logs\blocked_ips.txt
+2025-11-09T13:36:05.532346Z - Windows Firewall rule added for 192.168.194.161 (rule: Honeypot_Block_192.168.194.161)
+2025-11-09T13:43:19.415094Z - Blocked IP 127.0.0.1 (reason: SQL_INJECTION) - added to D:\JOEL PERSONAL\7th sem\Application security II- Monitoring and Mitigation\secure-web-honeypot\logs\blocked_ips.txt
+2025-11-09T13:43:19.604385Z - Windows Firewall rule added for 127.0.0.1 (rule: Honeypot_Block_127.0.0.1)
+2025-11-09T13:43:29.109187Z - Blocked IP 192.168.194.23 (reason: SQL_INJECTION) - added to D:\JOEL PERSONAL\7th sem\Application security II- Monitoring and Mitigation\secure-web-honeypot\logs\blocked_ips.txt
+2025-11-09T13:43:29.288709Z - Windows Firewall rule added for 192.168.194.23 (rule: Honeypot_Block_192.168.194.23)
